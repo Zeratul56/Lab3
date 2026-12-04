@@ -15,3 +15,4 @@
 1. Убедитесь, что установлен [.NET SDK](https://dotnet.microsoft.com/download). 
 2. Создайте консольный проект и поместите код в 
 `Program.cs`: ```bash dotnet new console -n ConsoleMenuApp cd ConsoleMenuApp
+![Схема](Shestopalov_Maxim_laba_3.png)
